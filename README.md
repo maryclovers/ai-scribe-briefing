@@ -20,4 +20,4 @@ If the national evaluation shows that the time really does turn into patients be
 
 Two pages means leaving things out. I do not cover GPs properly, or what happens to the recordings, or whether these tools struggle with accents. The evidence is as of 30 December 2026 and this moves quickly. Every number has a numbered source at the end of the briefing, with a link, so please check me.
 
-Written by Clovers Akitoye with AI-assisted research and drafting.
+Written by Clovers Akitoye.
