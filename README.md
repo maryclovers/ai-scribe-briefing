@@ -1,6 +1,6 @@
 # Two page briefing on AI note writing in hospitals
 
-A minister has ten minutes before a meeting and the question is whether NHS hospitals should let AI write up doctors' notes. I read the public evidence, turned it into two pages and picked an option. It is a practice exercise and nobody in government asked me for it.
+A minister has ten minutes before a meeting and the question is whether NHS hospitals should let AI write up doctors' notes. This takes the public evidence, turns it into two pages and picks an option. It is a practice exercise and nobody in government asked me for it.
 
 [Read the briefing](briefing.pdf). There is a [Word version](briefing.docx) too.
 
